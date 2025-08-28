@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Cards</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald|Montserrat"><!--adding multiple fonts-->
+</head>
+<body>
+    <div id="mainContainer">
+        <div id="container">
+            <div id="name-container">
+                <h1 id="pokemonName" >Bulbasaure</h1>
+                <img id="logo" src="assets/pokeball.png" alt="">
+                <h3 id="pokemonNumber" >#0443</h3>
+            </div>
+        <img id="image" src="assets/Bulbasaur.png" alt="">
+        <div id="attributes">
+            <div id="attribute1">dragon</div>
+            <div id="attribute2">ground</div>
+        </div>
+        <h3 id="about" class="heading">About</h3>
+        <div id="aboutInfo">
+            <div id="about-weight" class="flexColumn">
+                <div class="flexRow">
+                    <img class="svg" src="assets/weight.svg" alt="weight">
+                    <p id="weight">205</p>
+                </div>
+                <p class="subheadings">Weight</p>
+            </div>
+            <div id="about-height" class="flexColumn">
+                <div class="flexRow">
+                    <img class="svg" src="assets/height.svg" alt="height">
+                    <p id="height">7</p>
+                </div>
+                <p class="subheadings">Height</p>
+            </div>
+            <div id="about-moves" class="flexColumn">
+                        <li>Chlorophyll</li>
+                        <li>Overgrow</li>
+                        <li>Sand-veil</li>
+                        <li>Rough-skin</li>
+                <p class="subheadings">Moves</p>
+            </div>   
+        </div>
+        <div id="discription">
+            It nests in small horizontal holes in cave walls.It pounces to catch prey that stray too close.
+        </div>
+        <div id="base-stats">
+            <h3 class="heading">Base Stats</h3>
+        
+            <div class="stat" data-value="58">
+            <span>HP</span>
+            <span class="number">58</span>
+            <div class="bar"><div class="fill"></div></div>
+            </div>
+        
+            <div class="stat" data-value="70">
+            <span>ATK</span>
+            <span class="number">70</span>
+            <div class="bar"><div class="fill"></div></div>
+            </div>
+        
+            <div class="stat" data-value="45">
+            <span>DEF</span>
+            <span class="number">45</span>
+            <div class="bar"><div class="fill"></div></div>
+            </div>
+        
+            <div class="stat" data-value="42">
+            <span>SPD</span>
+            <span class="number">42</span>
+            <div class="bar"><div class="fill"></div></div>
+            </div>
+        </div>
+        </div>
+            <button id="randomCard"> Random Cards</button>
+    </div>
+
+    
+
+
+      <script src="script.js"></script>
+</body>
+</html>
